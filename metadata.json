@@ -1,0 +1,5 @@
+{
+  "name": "Customer Journey CRM",
+  "description": "A comprehensive customer management system with visit tracking and journey logging, powered by Supabase.",
+  "requestFramePermissions": []
+}
